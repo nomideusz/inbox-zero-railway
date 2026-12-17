@@ -217,7 +217,7 @@
         "restartPolicyMaxRetries": 10
       },
       "source": {
-        "image": "redis:8.10.2-alpine"
+        "image": "redis:8.10.5-alpine"
       },
       "networking": {
         "serviceDomains": {}
